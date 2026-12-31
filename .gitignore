@@ -1,0 +1,6 @@
+# firmware and songs aren't mine to upload
+*.bin
+*.wav
+*.mp3
+*_unpack/
+dumps/
